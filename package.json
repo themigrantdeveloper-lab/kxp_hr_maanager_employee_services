@@ -1,0 +1,24 @@
+{
+  "name": "hr-employee",
+  "version": "0.0.1",
+  "description": "HR-Employee Domain",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "author name",
+  "license": "ISC",
+  "dependencies": {
+    "mongoose": "^3.8.16"
+  },
+  "devDependencies": {
+    "should": "^4.0.4",
+    "mocha": "^1.21.4",
+    "grunt-contrib-watch": "^0.6.1",
+    "grunt": "^0.4.5",
+    "grunt-contrib-jshint": "^0.10.0"
+  }
+}
